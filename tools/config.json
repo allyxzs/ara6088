@@ -1,0 +1,33 @@
+{
+ "n": 6088,
+ "name": "Neighborhood Festivals & Traditions Chronicler",
+ "function": "Diary of festivals and quermesses attended",
+ "palette": "#38bdf8",
+ "layout": "quermesse-cards",
+ "port": 60880,
+ "defaults": [
+  40.0,
+  10.0,
+  3.0,
+  8.0
+ ],
+ "result": [
+  30.0,
+  3.75,
+  34.0,
+  25.0
+ ],
+ "inputs": [
+  "Festivals to record in the diary",
+  "Already recorded",
+  "Recorded per month",
+  "Months of diary"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per month",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M42 22 h36 l8 18 v44 l-8 18 H42 l-8-18 V40z\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"62\" r=\"12\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"5\"/><path d=\"M60 22 v-8 M60 110 v-8\" stroke=\"#38bdf8\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
