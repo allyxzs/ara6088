@@ -1,0 +1,10 @@
+name: ara6088
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Neighborhood Festivals & Traditions Chronicler — Diary of festivals and quermesses attended (ARA 6088, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6088:
+    main: src/main.cr
